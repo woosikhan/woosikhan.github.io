@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://woosikhan.github.io/tooldeck/sitemap.xml
+Sitemap: https://woosikhan.github.io/sitemap.xml
